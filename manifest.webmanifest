@@ -1,7 +1,7 @@
 {
-  "name": "Objectif 80 kg",
-  "short_name": "Objectif 80 kg",
-  "description": "Suivi personnel du poids, de la marche, des repas et de l'hydratation.",
+  "name": "Objectif Mathys Maneta",
+  "short_name": "Objectif Mathys",
+  "description": "Suivi personnel du poids, de la marche, des repas, des menus et de l'hydratation.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f4f7f4",

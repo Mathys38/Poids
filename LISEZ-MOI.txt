@@ -1,26 +1,18 @@
-# Objectif 80 kg — application web installable
+OBJECTIF MATHYS MANETA
 
-## Installation sur iPhone
-Cette version est une PWA (application web progressive), pas une application native App Store.
+Application web progressive (PWA) de suivi personnel.
 
-1. Hébergez le contenu de ce dossier sur un site HTTPS (par exemple GitHub Pages ou un hébergement web statique).
-2. Ouvrez l'adresse HTTPS dans Safari sur l'iPhone.
-3. Touchez **Partager** puis **Sur l’écran d’accueil**.
-4. Activez **Ouvrir comme app web** si l'option apparaît, puis touchez **Ajouter**.
+Installation iPhone :
+1. Héberger le contenu de ce dossier sur GitHub Pages (HTTPS).
+2. Ouvrir l'adresse du site dans Safari.
+3. Toucher Partager > Sur l'écran d'accueil > Ajouter.
 
-Une fois installée, l'interface et ses fonctions principales peuvent être utilisées hors ligne après le premier chargement.
+Fonctions :
+- Suivi du poids, historique et graphique
+- Journal alimentaire
+- Calendrier de menus sur 7 jours, avec rotation hebdomadaire et accès à la semaine suivante
+- Liste de courses hebdomadaire
+- Suivi manuel de la marche et de l'hydratation
+- Thème clair/sombre et export des données
 
-## Fonctions incluses
-- Suivi du poids et historique avec graphique
-- Journal alimentaire et estimation des calories saisies
-- Saisie manuelle des pas, minutes et distance de marche
-- Suivi de l'eau
-- Tableau de bord et export JSON
-- Thème clair / sombre
-- Données enregistrées localement dans le navigateur de l'appareil
-
-## Limites importantes
-- Le compteur de pas n'accède pas automatiquement à Apple Santé : reporte les pas affichés dans l'app Santé ou sur ta montre.
-- Les données restent sur cet appareil et ne sont pas synchronisées ni sauvegardées dans le cloud. Utilise régulièrement l'export JSON.
-- Les calories sont saisies manuellement ; l'application ne reconnaît pas les aliments par photo ou code-barres.
-- Le repère de 2 500 kcal est indicatif, non médical. Fais valider ton objectif alimentaire par un médecin ou un diététicien, notamment avec un objectif de perte de 40 kg.
+Les données de suivi restent stockées localement dans le navigateur. Le calendrier propose des idées de repas économiques sans poisson ; il ne remplace pas un avis médical.
